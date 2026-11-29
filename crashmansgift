@@ -1,0 +1,65 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME</title>
+    <link rel="icon" href="tinycrash.ico" type="image/x-icon">
+    <meta name="description" content="Official home page of BenjiStyles19. Independent multimedia creator, artist, animator, and musician.">
+    <meta name="keywords" content="BenjiStyles19, benjistyles19.com, independent creator">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "BenjiStyles19",
+      "url": "https://benjistyles19.com",
+      "jobTitle": "Independent Multimedia Creator",
+      "description": "BenjiStyles19 is an independent multimedia creator specializing in digital art, music, indie animation, and content creation.",
+      "sameAs": [
+        "https://www.youtube.com/@benjistyles19",
+        "https://soundcloud.com/benjistyles19"
+      ]
+    }
+    </script>
+
+    <style>
+        body {
+background: linear-gradient(
+    170deg,
+    #7ec76b 0%,
+    #ffffff 70%
+);
+
+            background-attachment: fixed;
+        }
+
+        .homepage {
+            display: flex;
+            align-items: flex-start;
+            gap: 35px;
+            flex-wrap: wrap;
+        }
+
+        .main-content {
+            flex: 1;
+            min-width: 280px;
+            text-align: left;
+        }
+
+    </style>
+</head>
+
+<body class="vc-init">
+    <h1>from crashman...</h1>
+<p>well, to Pe honest. i don't have much to give!</p>
+<p>however,  cAn give you this one thinG.</p>
+<p>It's a snEak peak to cheeseboy's kingdom, season 2!</p>
+
+<video width="640" height="360" controls>
+  <source src="cheeseboysneak.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+<p>merry christmas! i really hope this is enough to make you happy, otherwise i hope you get a better 
+gift soon.</p>
+</body>
+</html>
